@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": 1,
+    "nama": "Muscle Building",
+    "kategori": "Strength",
+    "level": "Menengah",
+    "durasi": "4-5 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800",
+    "deskripsi": "Program untuk membantu meningkatkan kekuatan dan massa otot melalui latihan beban secara teratur.",
+    "fokus": "Dada, punggung, bahu, dan lengan"
+  },
+  {
+    "id": 2,
+    "nama": "Fat Burning",
+    "kategori": "Cardio",
+    "level": "Menengah",
+    "durasi": "3-4 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800",
+    "deskripsi": "Program yang menggabungkan aktivitas kardio dan latihan kekuatan untuk mendukung pengelolaan berat badan.",
+    "fokus": "Stamina dan kebugaran tubuh"
+  },
+  {
+    "id": 3,
+    "nama": "Full Body Workout",
+    "kategori": "Full Body",
+    "level": "Pemula",
+    "durasi": "3 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+    "deskripsi": "Program latihan seluruh tubuh yang cocok untuk membangun kebiasaan olahraga secara bertahap.",
+    "fokus": "Seluruh kelompok otot"
+  },
+  {
+    "id": 4,
+    "nama": "Beginner Workout",
+    "kategori": "Beginner",
+    "level": "Pemula",
+    "durasi": "3 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800",
+    "deskripsi": "Program dasar bagi pemula untuk mengenal gerakan olahraga dan membangun rutinitas latihan.",
+    "fokus": "Teknik dasar dan kebugaran"
+  },
+  {
+    "id": 5,
+    "nama": "Upper Body",
+    "kategori": "Strength",
+    "level": "Menengah",
+    "durasi": "2-3 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1534368270820-9de3d8053204?w=800",
+    "deskripsi": "Program yang berfokus pada latihan bagian atas tubuh menggunakan berat badan atau alat beban.",
+    "fokus": "Dada, bahu, punggung, dan lengan"
+  },
+  {
+    "id": 6,
+    "nama": "Lower Body",
+    "kategori": "Strength",
+    "level": "Menengah",
+    "durasi": "2 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800",
+    "deskripsi": "Program untuk melatih kekuatan dan kestabilan otot bagian bawah tubuh.",
+    "fokus": "Paha, betis, dan bokong"
+  },
+  {
+    "id": 7,
+    "nama": "Cardio Training",
+    "kategori": "Cardio",
+    "level": "Pemula",
+    "durasi": "3-4 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800",
+    "deskripsi": "Program aktivitas kardio untuk membantu meningkatkan daya tahan dan kebugaran jantung.",
+    "fokus": "Stamina dan daya tahan"
+  },
+  {
+    "id": 8,
+    "nama": "Flexibility Training",
+    "kategori": "Flexibility",
+    "level": "Pemula",
+    "durasi": "3-5 hari/minggu",
+    "gambar": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800",
+    "deskripsi": "Program peregangan untuk membantu menjaga kelenturan tubuh dan mobilitas.",
+    "fokus": "Kelenturan dan mobilitas"
+  }
+]

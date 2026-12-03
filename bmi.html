@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalkulator BMI - FitLife</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">F</span>
+                Fit<span>Life.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Beranda</a>
+                <a href="latihan.html">Latihan</a>
+                <a href="program.html">Program</a>
+                <a href="bmi.html" class="active">Kalkulator BMI</a>
+                <a href="tentang.html">Tentang Kami</a>
+            </nav>
+
+            <a href="latihan.html" class="nav-button">
+                Mulai Latihan
+            </a>
+        </div>
+    </header>
+
+
+    <!-- PAGE HEADER -->
+    <section class="bmi-header">
+        <div class="container">
+            <span class="section-label">KNOW YOUR BODY</span>
+
+            <h1>
+                BMI <span>Calculator.</span>
+            </h1>
+
+            <p>
+                Kenali indeks massa tubuhmu dan dapatkan gambaran
+                awal mengenai kondisi berat badan berdasarkan
+                tinggi badan.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- BMI EXPLANATION -->
+    <section class="bmi-explanation">
+        <div class="container bmi-explanation-content">
+
+            <div class="bmi-explanation-icon">ⓘ</div>
+
+            <div>
+                <span class="section-label">ABOUT BMI</span>
+                <h2>Apa Itu BMI?</h2>
+
+                <p>
+                    Body Mass Index (BMI) atau Indeks Massa Tubuh (IMT)
+                    adalah metode sederhana untuk memperkirakan
+                    kategori berat badan seseorang berdasarkan
+                    perbandingan berat dan tinggi badan.
+                </p>
+
+                <p>
+                    BMI dihitung dengan membagi berat badan dalam
+                    kilogram dengan kuadrat tinggi badan dalam meter.
+                    Hasilnya dapat digunakan sebagai gambaran awal
+                    untuk mengetahui kategori berat badan.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- BMI CALCULATOR -->
+    <section class="bmi-section">
+        <div class="container">
+
+            <div class="bmi-calculator">
+
+                <div class="bmi-calculator-heading">
+                    <span class="section-label">BMI CHECKER</span>
+                    <h2>Hitung BMI Kamu.</h2>
+
+                    <p>
+                        Masukkan data tubuhmu untuk mengetahui
+                        hasil perhitungan BMI.
+                    </p>
+                </div>
+
+
+                <form id="bmiForm">
+
+                    <!-- GENDER -->
+                    <div class="bmi-gender-group">
+                        <label class="bmi-gender-title">
+                            Jenis Kelamin
+                        </label>
+
+                        <div class="bmi-gender-options">
+
+                            <label class="bmi-gender-card">
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Pria"
+                                    required
+                                >
+
+                                <span class="bmi-gender-card-content">
+                                    <span class="bmi-gender-icon">♂</span>
+                                    <strong>Pria</strong>
+                                    <small>Laki-laki</small>
+                                </span>
+                            </label>
+
+                            <label class="bmi-gender-card">
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Wanita"
+                                    required
+                                >
+
+                                <span class="bmi-gender-card-content">
+                                    <span class="bmi-gender-icon">♀</span>
+                                    <strong>Wanita</strong>
+                                    <small>Perempuan</small>
+                                </span>
+                            </label>
+
+                        </div>
+                    </div>
+
+
+                    <!-- WEIGHT -->
+                    <div class="bmi-input-group">
+                        <label for="weight">Berat Badan (kg)</label>
+
+                        <div class="bmi-input-wrapper">
+                            <input
+                                type="number"
+                                id="weight"
+                                placeholder="Contoh: 65"
+                                min="1"
+                                max="500"
+                                step="0.1"
+                                required
+                            >
+                            <span>KG</span>
+                        </div>
+                    </div>
+
+
+                    <!-- HEIGHT -->
+                    <div class="bmi-input-group">
+                        <label for="height">Tinggi Badan (cm)</label>
+
+                        <div class="bmi-input-wrapper">
+                            <input
+                                type="number"
+                                id="height"
+                                placeholder="Contoh: 170"
+                                min="50"
+                                max="250"
+                                step="0.1"
+                                required
+                            >
+                            <span>CM</span>
+                        </div>
+                    </div>
+
+
+                    <button type="submit" class="bmi-submit-button">
+                        Hitung BMI
+                    </button>
+
+                </form>
+
+                <p class="bmi-note">
+                    * Kalkulator ini menggunakan kategori BMI untuk orang dewasa.
+                </p>
+
+            </div>
+
+
+            <!-- BMI CATEGORY GUIDE -->
+            <div class="bmi-guide">
+
+                <div class="bmi-guide-heading">
+                    <span class="section-label">BMI REFERENCE</span>
+                    <h2>Kategori BMI Dewasa</h2>
+                </div>
+
+                <div class="bmi-category-grid">
+
+                    <div class="bmi-category-card">
+                        <span class="bmi-category-dot underweight"></span>
+                        <h3>Berat Badan Kurang</h3>
+                        <strong>Di bawah 18,5</strong>
+                    </div>
+
+                    <div class="bmi-category-card">
+                        <span class="bmi-category-dot normal"></span>
+                        <h3>Berat Badan Normal</h3>
+                        <strong>18,5 – 24,9</strong>
+                    </div>
+
+                    <div class="bmi-category-card">
+                        <span class="bmi-category-dot overweight"></span>
+                        <h3>Berat Badan Berlebih</h3>
+                        <strong>25,0 – 29,9</strong>
+                    </div>
+
+                    <div class="bmi-category-card">
+                        <span class="bmi-category-dot obesity"></span>
+                        <h3>Obesitas</h3>
+                        <strong>30,0 ke atas</strong>
+                    </div>
+
+                </div>
+
+                <p class="bmi-guide-note">
+                    Kategori tersebut merupakan acuan umum untuk orang dewasa.
+                    BMI tidak mengukur komposisi tubuh secara langsung dan
+                    tidak menggantikan pemeriksaan tenaga kesehatan.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- RESULT POPUP -->
+    <div class="bmi-modal" id="bmiModal" aria-hidden="true">
+
+        <div class="bmi-modal-content" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+
+            <button type="button" class="bmi-modal-close" id="closeModal" aria-label="Tutup">
+                ×
+            </button>
+
+            <span class="section-label">YOUR BMI RESULT</span>
+
+            <h2 id="resultTitle">Hasil BMI Kamu</h2>
+
+            <div class="bmi-result-circle">
+                <span id="bmiValue">0.0</span>
+                <small>BMI</small>
+            </div>
+
+            <div class="bmi-result-category" id="bmiCategory">
+                Kategori BMI
+            </div>
+
+            <p class="bmi-result-description" id="bmiDescription">
+                Penjelasan hasil BMI akan muncul di sini.
+            </p>
+
+            <div class="bmi-result-info">
+                <span>Jenis kelamin</span>
+                <strong id="resultGender">-</strong>
+
+                <span>Berat badan</span>
+                <strong id="resultWeight">0 kg</strong>
+
+                <span>Tinggi badan</span>
+                <strong id="resultHeight">0 cm</strong>
+            </div>
+
+            <!-- ACTIVITY RECOMMENDATION -->
+            <div class="bmi-activity-recommendation">
+                <div class="bmi-activity-icon">✦</div>
+
+                <div>
+                    <h3>Saran Aktivitas</h3>
+                    <p id="bmiActivity">
+                        Saran aktivitas akan muncul di sini.
+                    </p>
+                </div>
+            </div>
+
+            <p class="bmi-result-disclaimer">
+                Hasil ini merupakan perkiraan awal dan bukan diagnosis medis.
+                Rumus BMI dewasa sama untuk pria dan wanita.
+            </p>
+
+            <button type="button" class="bmi-modal-button" id="recalculateButton">
+                Hitung Ulang
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">F</span>
+                    Fit<span>Life.</span>
+                </a>
+
+                <p>
+                    Platform informasi kebugaran untuk membantu
+                    membangun gaya hidup yang lebih sehat dan aktif.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="index.html">Beranda</a>
+                <a href="latihan.html">Latihan</a>
+                <a href="program.html">Program</a>
+                <a href="bmi.html">Kalkulator BMI</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Informasi</h4>
+                <a href="tentang.html">Tentang Kami</a>
+                <a href="latihan.html">Panduan Latihan</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 FitLife. All Rights Reserved.</p>
+                <p>Build Your Stronger Self.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/bmi.js"></script>
+
+</body>
+</html>

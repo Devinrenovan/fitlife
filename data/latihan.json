@@ -1,0 +1,320 @@
+
+[
+  {
+    "id": 1,
+    "nama": "Push Up",
+    "kategori": "Bodyweight",
+    "otot": "Dada, bahu, trisep",
+    "durasi": "3 set × 12 repetisi",
+    "gambar": "https://images.unsplash.com/photo-1598971639058-fab3c3109a00?w=800",
+    "deskripsi": "Gerakan dasar untuk melatih kekuatan otot dada, bahu, dan lengan.",
+    "videoId": "WDIpL0pjun0",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 8, "satuan": "repetisi", "istirahat": "60–90 detik"},
+      "menengah": {"set": 3, "jumlah": 12, "satuan": "repetisi", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 15, "satuan": "repetisi", "istirahat": "45–60 detik"}
+    },
+    "catatanVariasi": "Jika Anda sudah mampu melakukan Standard Push Up dengan baik, cobalah variasi lainnya seperti Diamond Push Up, Decline Push Up, dan Archer Push Up."
+  },
+  {
+    "id": 2,
+    "nama": "Pull Up",
+    "kategori": "Strength",
+    "otot": "Punggung, bisep",
+    "durasi": "3 set × 8 repetisi",
+    "gambar": "images/latihan/pull up.jpg",
+    "deskripsi": "Latihan menarik tubuh ke atas untuk memperkuat otot punggung dan lengan.",
+    "videoId": "9yVGh3XbJ34",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 3, "satuan": "repetisi", "istirahat": "90 detik"},
+      "menengah": {"set": 3, "jumlah": 6, "satuan": "repetisi", "istirahat": "90 detik"},
+      "lanjutan": {"set": 3, "jumlah": 8, "satuan": "repetisi", "istirahat": "90–120 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Pull Up standar, Anda dapat mencoba Chin Up, Wide Grip Pull Up, dan Weighted Pull Up."
+  },
+  {
+    "id": 3,
+    "nama": "Squat",
+    "kategori": "Bodyweight",
+    "otot": "Paha, bokong",
+    "durasi": "3 set × 15 repetisi",
+    "gambar": "images/latihan/squat.jpg",
+    "deskripsi": "Gerakan dasar untuk melatih kekuatan otot kaki dan pinggul.",
+    "videoId": "xqvCmoLULNY",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 10, "satuan": "repetisi", "istirahat": "60 detik"},
+      "menengah": {"set": 3, "jumlah": 15, "satuan": "repetisi", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 20, "satuan": "repetisi", "istirahat": "60–90 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Squat standar, Anda dapat mencoba Jump Squat, Sumo Squat, dan Bulgarian Split Squat."
+  },
+  {
+    "id": 4,
+    "nama": "Plank",
+    "kategori": "Bodyweight",
+    "otot": "Perut, inti tubuh",
+    "durasi": "3 set × 30 detik",
+    "gambar": "https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=800",
+    "deskripsi": "Latihan menahan posisi tubuh untuk memperkuat otot inti.",
+    "videoId": "mwlp75MS6Rg",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 20, "satuan": "detik", "istirahat": "45–60 detik"},
+      "menengah": {"set": 3, "jumlah": 30, "satuan": "detik", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 45, "satuan": "detik", "istirahat": "60 detik"}
+    },
+    "catatanVariasi": "Jika sudah mampu melakukan Plank standar dengan baik, Anda dapat mencoba Side Plank, Plank Shoulder Tap, dan Plank Up Down."
+  },
+  {
+    "id": 5,
+    "nama": "Dumbbell Curl",
+    "kategori": "Strength",
+    "otot": "Bisep",
+    "durasi": "3 set × 12 repetisi",
+    "gambar": "images/latihan/dumbbell curl.jpg",
+    "deskripsi": "Latihan menggunakan dumbbell untuk meningkatkan kekuatan otot bisep.",
+    "videoId": "6NA1czIh22w",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 10, "satuan": "repetisi", "istirahat": "60 detik"},
+      "menengah": {"set": 3, "jumlah": 12, "satuan": "repetisi", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 15, "satuan": "repetisi", "istirahat": "60 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Dumbbell Curl standar, Anda dapat mencoba Hammer Curl, Concentration Curl, dan Incline Dumbbell Curl."
+  },
+  {
+    "id": 6,
+    "nama": "Bench Press",
+    "kategori": "Strength",
+    "otot": "Dada, trisep",
+    "durasi": "3 set × 10 repetisi",
+    "gambar": "images/latihan/bench press.jpg",
+    "deskripsi": "Latihan beban untuk melatih kekuatan otot dada dan lengan.",
+    "videoId": "CayG6UYqL8g",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 8, "satuan": "repetisi", "istirahat": "90 detik"},
+      "menengah": {"set": 3, "jumlah": 10, "satuan": "repetisi", "istirahat": "90 detik"},
+      "lanjutan": {"set": 3, "jumlah": 12, "satuan": "repetisi", "istirahat": "90–120 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Bench Press standar, Anda dapat mencoba Incline Bench Press, Decline Bench Press, dan Close Grip Bench Press."
+  },
+  {
+    "id": 7,
+    "nama": "Deadlift",
+    "kategori": "Strength",
+    "otot": "Punggung, kaki, bokong",
+    "durasi": "3 set × 8 repetisi",
+    "gambar": "https://images.unsplash.com/photo-1534368270820-9de3d8053204?w=800",
+    "deskripsi": "Latihan beban untuk melatih beberapa kelompok otot tubuh sekaligus.",
+    "videoId": "Z6gcRfPNcZo",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 6, "satuan": "repetisi", "istirahat": "120 detik"},
+      "menengah": {"set": 3, "jumlah": 8, "satuan": "repetisi", "istirahat": "120 detik"},
+      "lanjutan": {"set": 3, "jumlah": 10, "satuan": "repetisi", "istirahat": "120–180 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Deadlift standar, Anda dapat mempelajari Romanian Deadlift, Sumo Deadlift, dan Stiff Leg Deadlift dengan teknik yang benar."
+  },
+  {
+    "id": 8,
+    "nama": "Shoulder Press",
+    "kategori": "Strength",
+    "otot": "Bahu, trisep",
+    "durasi": "3 set × 10 repetisi",
+    "gambar": "images/latihan/soulder press.jpg",
+    "deskripsi": "Latihan mendorong beban ke atas untuk memperkuat otot bahu.",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 8, "satuan": "repetisi", "istirahat": "60 detik"},
+      "menengah": {"set": 3, "jumlah": 10, "satuan": "repetisi", "istirahat": "60–90 detik"},
+      "lanjutan": {"set": 3, "jumlah": 12, "satuan": "repetisi", "istirahat": "90 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Shoulder Press standar, Anda dapat mencoba Arnold Press, Push Press, dan Seated Shoulder Press."
+  },
+  {
+    "id": 9,
+    "nama": "Lunges",
+    "kategori": "Bodyweight",
+    "otot": "Paha, bokong",
+    "durasi": "3 set × 12 repetisi",
+    "gambar": "images/latihan/lunges.jpg",
+    "deskripsi": "Gerakan langkah ke depan untuk melatih kekuatan dan keseimbangan kaki.",
+    "videoId": "rVbnxGEobK0",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 8, "satuan": "repetisi per kaki", "istirahat": "60 detik"},
+      "menengah": {"set": 3, "jumlah": 10, "satuan": "repetisi per kaki", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 12, "satuan": "repetisi per kaki", "istirahat": "60–90 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Lunges standar, Anda dapat mencoba Reverse Lunges, Walking Lunges, dan Jumping Lunges."
+  },
+  {
+    "id": 10,
+    "nama": "Jumping Jacks",
+    "kategori": "Cardio",
+    "otot": "Seluruh tubuh",
+    "durasi": "3 set × 30 detik",
+    "gambar": "images/latihan/jumping jack.jpg",
+    "deskripsi": "Gerakan kardio sederhana untuk meningkatkan denyut jantung.",
+    "videoId": "uLVt6u15L98",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 20, "satuan": "detik", "istirahat": "45 detik"},
+      "menengah": {"set": 3, "jumlah": 30, "satuan": "detik", "istirahat": "45 detik"},
+      "lanjutan": {"set": 3, "jumlah": 45, "satuan": "detik", "istirahat": "60 detik"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa dengan Jumping Jacks, Anda dapat mencoba Seal Jacks, Cross Jacks, dan Squat Jacks."
+  },
+  {
+    "id": 11,
+    "nama": "Running",
+    "kategori": "Cardio",
+    "otot": "Kaki, jantung",
+    "durasi": "20 menit",
+    "gambar": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800",
+    "deskripsi": "Aktivitas berlari untuk meningkatkan stamina dan kebugaran kardiovaskular.",
+    "videoId": "njKL2o37KEo",
+    "panduan": {
+      "pemula": {"set": 1, "jumlah": 15, "satuan": "menit", "istirahat": "Jalan santai sesuai kebutuhan"},
+      "menengah": {"set": 1, "jumlah": 20, "satuan": "menit", "istirahat": "Jalan santai sesuai kebutuhan"},
+      "lanjutan": {"set": 1, "jumlah": 30, "satuan": "menit", "istirahat": "Pemulihan sesuai kondisi tubuh"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa berlari, Anda dapat mencoba Interval Running, Tempo Running, dan Hill Running secara bertahap."
+  },
+  {
+    "id": 12,
+    "nama": "Cycling",
+    "kategori": "Cardio",
+    "otot": "Paha, betis",
+    "durasi": "20 menit",
+    "gambar": "images/latihan/cycling.jpg",
+    "deskripsi": "Latihan bersepeda untuk meningkatkan daya tahan tubuh.",
+    "panduan": {
+      "pemula": {"set": 1, "jumlah": 15, "satuan": "menit", "istirahat": "Santai sesuai kebutuhan"},
+      "menengah": {"set": 1, "jumlah": 25, "satuan": "menit", "istirahat": "Santai sesuai kebutuhan"},
+      "lanjutan": {"set": 1, "jumlah": 35, "satuan": "menit", "istirahat": "Pemulihan sesuai kondisi tubuh"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa bersepeda, Anda dapat mencoba Interval Cycling, Hill Cycling, dan Endurance Cycling."
+  },
+  {
+    "id": 13,
+    "nama": "Burpees",
+    "kategori": "Cardio",
+    "otot": "Seluruh tubuh",
+    "durasi": "3 set × 10 repetisi",
+    "gambar": "images/latihan/burpees.jpg",
+    "deskripsi": "Gerakan intensitas tinggi yang menggabungkan squat, plank, dan lompatan.",
+    "videoId": "TU8QYVW0gDU",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 5, "satuan": "repetisi", "istirahat": "90 detik"},
+      "menengah": {"set": 3, "jumlah": 8, "satuan": "repetisi", "istirahat": "90 detik"},
+      "lanjutan": {"set": 3, "jumlah": 12, "satuan": "repetisi", "istirahat": "90–120 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Burpees standar, Anda dapat mencoba Box Jump Burpees, Push Up Burpees, dan Broad Jump Burpees."
+  },
+  {
+    "id": 14,
+    "nama": "Mountain Climbers",
+    "kategori": "Cardio",
+    "otot": "Perut, kaki",
+    "durasi": "3 set × 30 detik",
+    "gambar": "images/latihan/mountain climbers.png",
+    "deskripsi": "Gerakan dinamis untuk melatih otot inti sekaligus meningkatkan stamina.",
+    "videoId": "K3Xt4QH4b-U",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 20, "satuan": "detik", "istirahat": "45–60 detik"},
+      "menengah": {"set": 3, "jumlah": 30, "satuan": "detik", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 45, "satuan": "detik", "istirahat": "60 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Mountain Climbers standar, Anda dapat mencoba Cross Body Mountain Climbers, Slow Mountain Climbers, dan Spider Mountain Climbers."
+  },
+  {
+    "id": 15,
+    "nama": "Yoga Stretch",
+    "kategori": "Flexibility",
+    "otot": "Seluruh tubuh",
+    "durasi": "10 menit",
+    "gambar": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800",
+    "deskripsi": "Rangkaian peregangan untuk membantu meningkatkan kelenturan tubuh.",
+    "videoId": "yXy4gbjopIE",
+    "panduan": {
+      "pemula": {"set": 1, "jumlah": 8, "satuan": "menit", "istirahat": "Sesuai kebutuhan"},
+      "menengah": {"set": 1, "jumlah": 12, "satuan": "menit", "istirahat": "Sesuai kebutuhan"},
+      "lanjutan": {"set": 1, "jumlah": 15, "satuan": "menit", "istirahat": "Sesuai kebutuhan"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa melakukan peregangan dasar, Anda dapat mencoba Vinyasa Yoga, Power Yoga, dan Ashtanga Yoga dengan bimbingan yang sesuai."
+  },
+  {
+    "id": 16,
+    "nama": "Hamstring Stretch",
+    "kategori": "Flexibility",
+    "otot": "Paha belakang",
+    "durasi": "3 set × 20 detik",
+    "gambar": "images/latihan/hamstring.jpg",
+    "deskripsi": "Peregangan untuk membantu menjaga kelenturan otot paha belakang.",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 20, "satuan": "detik per sisi", "istirahat": "15–30 detik"},
+      "menengah": {"set": 3, "jumlah": 30, "satuan": "detik per sisi", "istirahat": "15–30 detik"},
+      "lanjutan": {"set": 3, "jumlah": 40, "satuan": "detik per sisi", "istirahat": "15–30 detik"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa melakukan Hamstring Stretch, Anda dapat mencoba Standing Hamstring Stretch, Seated Hamstring Stretch, dan Single Leg Hamstring Stretch."
+  },
+  {
+    "id": 17,
+    "nama": "Child's Pose",
+    "kategori": "Flexibility",
+    "otot": "Punggung, pinggul",
+    "durasi": "3 set × 30 detik",
+    "gambar": "images/latihan/child pose.jpg",
+    "deskripsi": "Posisi peregangan untuk membantu merilekskan punggung dan pinggul.",
+    "videoId": "_ZX_zTOBgp8",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 20, "satuan": "detik", "istirahat": "15–30 detik"},
+      "menengah": {"set": 3, "jumlah": 30, "satuan": "detik", "istirahat": "15–30 detik"},
+      "lanjutan": {"set": 3, "jumlah": 45, "satuan": "detik", "istirahat": "15–30 detik"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa dengan Child's Pose, Anda dapat mencoba Extended Child's Pose, Side Stretch Child's Pose, dan Thread the Needle."
+  },
+  {
+    "id": 18,
+    "nama": "Glute Bridge",
+    "kategori": "Bodyweight",
+    "otot": "Bokong, paha belakang",
+    "durasi": "3 set × 15 repetisi",
+    "gambar": "images/latihan/glute.jpg",
+    "deskripsi": "Gerakan mengangkat pinggul untuk melatih otot bokong dan bagian belakang kaki.",
+    "videoId": "wPM8icPu6H8",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 10, "satuan": "repetisi", "istirahat": "60 detik"},
+      "menengah": {"set": 3, "jumlah": 15, "satuan": "repetisi", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 20, "satuan": "repetisi", "istirahat": "60–90 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Glute Bridge standar, Anda dapat mencoba Single Leg Glute Bridge, Elevated Glute Bridge, dan Marching Glute Bridge."
+  },
+  {
+    "id": 19,
+    "nama": "Bicycle Crunch",
+    "kategori": "Bodyweight",
+    "otot": "Perut",
+    "durasi": "3 set × 15 repetisi",
+    "gambar": "images/latihan/bicycle.jpg",
+    "deskripsi": "Variasi gerakan crunch untuk melatih otot perut.",
+    "videoId": "86d5wf3Xwz0",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 10, "satuan": "repetisi per sisi", "istirahat": "45–60 detik"},
+      "menengah": {"set": 3, "jumlah": 15, "satuan": "repetisi per sisi", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 20, "satuan": "repetisi per sisi", "istirahat": "60 detik"}
+    },
+    "catatanVariasi": "Jika sudah menguasai Bicycle Crunch, Anda dapat mencoba Reverse Crunch, V-Up, dan Russian Twist."
+  },
+  {
+    "id": 20,
+    "nama": "Jump Rope",
+    "kategori": "Cardio",
+    "otot": "Betis, kaki, jantung",
+    "durasi": "3 set × 1 menit",
+    "gambar": "images/latihan/jump rope.jpg",
+    "deskripsi": "Latihan lompat tali untuk melatih koordinasi dan daya tahan tubuh.",
+    "videoId": "videos/tes.mp4",
+    "panduan": {
+      "pemula": {"set": 2, "jumlah": 30, "satuan": "detik", "istirahat": "45–60 detik"},
+      "menengah": {"set": 3, "jumlah": 60, "satuan": "detik", "istirahat": "60 detik"},
+      "lanjutan": {"set": 3, "jumlah": 90, "satuan": "detik", "istirahat": "60–90 detik"}
+    },
+    "catatanVariasi": "Jika sudah terbiasa melakukan Jump Rope, Anda dapat mencoba High Knees Jump Rope, Alternate Foot Jump, dan Double Unders."
+  }
+]
